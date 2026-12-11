@@ -5,6 +5,12 @@ var store = [{
         "url": "/portfolio/crime_storm_associations/",
         "teaser": "/portfolio/assets/images/violin_plot_teaser.png"
       },{
+        "title": "Equity in Education: An Explorative Analytics Dashboard",
+        "excerpt":"This is a custom-built analytical solution using the Plotly Dash framework in Python with a PostgreSQL database. Using open data from the New York State Education Department, I developed a dashboard for exploring questions about equity in high school graduation rate outcomes across New York State school districts. The live...","categories": [],
+        "tags": [],
+        "url": "/portfolio/educational_equity/",
+        "teaser": "/portfolio/assets/images/dashboard_screenshot.png"
+      },{
         "title": "Hospital Performance Analysis",
         "excerpt":"This is a business intelligence analytics case study using synthetic hospital data with the goal of delivering actionable, strategic insights to hospital administrators. I began by defining four key performance indicators (KPIs) in line with business priorities. These KPIs are: Utilization Rate = beds occupied / total available beds Refusal...","categories": [],
         "tags": [],
